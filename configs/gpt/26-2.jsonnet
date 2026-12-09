@@ -121,5 +121,6 @@
         { time: 5, name: 'Matt Mosby' },
       ],
     },
+    { subsession_id: 90666394, race_name: 'Mount Panorama Circuit' },
   ],
 }
