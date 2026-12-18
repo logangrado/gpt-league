@@ -123,6 +123,7 @@
       ],
     },
     { subsession_id: 90666394, race_name: 'Mount Panorama Circuit',
+      points_type: 'major',
       penalties: [
         { time: 5, name: 'Connor Burns'},
         { time: 5, name: 'Rich Minkler' },
